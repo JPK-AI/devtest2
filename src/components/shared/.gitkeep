@@ -1,0 +1,8 @@
+# Shared Components
+# 
+# Place reusable components shared across features, for example:
+# - Logo.tsx
+# - LoadingSpinner.tsx
+# - EmptyState.tsx
+# - ErrorBoundary.tsx
+# - SEOHead.tsx

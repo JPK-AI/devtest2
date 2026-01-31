@@ -1,0 +1,7 @@
+# TypeScript Type Definitions
+# 
+# Place your shared types here, for example:
+# - user.ts (User, Profile, Session types)
+# - api.ts (API response types)
+# - database.ts (Database model types)
+# - index.ts (Re-export all types)

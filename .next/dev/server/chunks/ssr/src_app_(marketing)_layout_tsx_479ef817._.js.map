@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/jxbar/OneDrive/Projects/JPK-AI/NextJS-Vercel/src/app/%28marketing%29/layout.tsx"],"sourcesContent":["import type { ReactNode } from \"react\";\r\n\r\ninterface MarketingLayoutProps {\r\n    children: ReactNode;\r\n}\r\n\r\nexport default function MarketingLayout({ children }: MarketingLayoutProps) {\r\n    return (\r\n        <div className=\"relative flex min-h-screen flex-col\">\r\n            {/* \r\n        Add your marketing layout components here:\r\n        - <Header /> or <Navbar />\r\n        - <main>{children}</main>\r\n        - <Footer />\r\n      */}\r\n            {children}\r\n        </div>\r\n    );\r\n}\r\n"],"names":[],"mappings":";;;;;;AAMe,SAAS,gBAAgB,EAAE,QAAQ,EAAwB;IACtE,qBACI,8OAAC;QAAI,WAAU;kBAOV;;;;;;AAGb"}}]
+}

@@ -1,0 +1,9 @@
+# Form Components
+# 
+# Place your custom form components here, for example:
+# - LoginForm.tsx
+# - RegisterForm.tsx
+# - ContactForm.tsx
+# - SearchForm.tsx
+#
+# Use with: react-hook-form + zod (already installed)

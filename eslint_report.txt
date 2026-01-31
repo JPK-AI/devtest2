@@ -1,0 +1,35 @@
+﻿
+C:\Users\jxbar\OneDrive\Projects\JPK-AI\NextJS-Vercel\src\app\[locale]\(admin)\admin\page.tsx
+  2:10  warning  'Button' is defined but never used  @typescript-eslint/no-unused-vars
+  3:8   warning  'Link' is defined but never used    @typescript-eslint/no-unused-vars
+
+C:\Users\jxbar\OneDrive\Projects\JPK-AI\NextJS-Vercel\src\app\[locale]\(admin)\admin\users\page.tsx
+  1:52  warning  'CardDescription' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jxbar\OneDrive\Projects\JPK-AI\NextJS-Vercel\src\app\[locale]\(dashboard)\dashboard\page.tsx
+  34:128  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  45:128  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  59:139  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jxbar\OneDrive\Projects\JPK-AI\NextJS-Vercel\src\app\[locale]\layout.tsx
+  6:10  warning  'GetServerSideProps' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jxbar\OneDrive\Projects\JPK-AI\NextJS-Vercel\src\components\dashboard\sidebar.tsx
+  3:10  warning  'cn' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jxbar\OneDrive\Projects\JPK-AI\NextJS-Vercel\src\components\landing\hero.tsx
+  3:8  warning  'Image' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jxbar\OneDrive\Projects\JPK-AI\NextJS-Vercel\src\components\landing\pricing.tsx
+  12:85  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\jxbar\OneDrive\Projects\JPK-AI\NextJS-Vercel\src\components\landing\testimonials.tsx
+   1:29   warning  'CardFooter' is defined but never used                           @typescript-eslint/no-unused-vars
+  32:37   error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  32:184  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Users\jxbar\OneDrive\Projects\JPK-AI\NextJS-Vercel\src\i18n\request.ts
+  9:56  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+Γ£û 14 problems (7 errors, 7 warnings)
+

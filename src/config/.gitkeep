@@ -1,0 +1,6 @@
+# Application Configuration
+# 
+# Place your config files here, for example:
+# - site.ts (Site metadata, navigation, footer links)
+# - constants.ts (App-wide constants)
+# - api.ts (API endpoints, base URLs)
